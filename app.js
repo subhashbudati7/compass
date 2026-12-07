@@ -419,7 +419,7 @@ document.addEventListener("submit", (e) => {
 /* ---------- start ---------- */
 async function start() {
   if (DEMO) { $("#app").hidden = false; await load(); return render(); }
-  const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2.45.4");
+  const { createClient } = await import("https://esm.sh/@supabase/supabase-js@2");
   sb = createClient(CFG.supabaseUrl, CFG.supabaseAnonKey);
   const { data } = await sb.auth.getSession();
   if (!data.session) {

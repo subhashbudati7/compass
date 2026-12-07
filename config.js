@@ -3,7 +3,7 @@
 // row level security (schema.sql) only lets you read and write your own rows.
 // Leave both empty to run in demo mode (data stays in this browser only).
 window.COMPASS_CONFIG = {
-  supabaseUrl: "",
-  supabaseAnonKey: "",
+  supabaseUrl: "https://hzuxpjgdvueyfuyrdqke.supabase.co",
+  supabaseAnonKey: "sb_publishable_8nArFQp3EZVnTVX92zWyqw_4UKeU5x9",
   name: "Subhash"
 };
